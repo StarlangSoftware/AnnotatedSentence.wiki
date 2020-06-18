@@ -34,6 +34,7 @@ To access all the words in a AnnotatedSentence:
 
 An annotated word is kept in AnnotatedWord class. To access the morphological analysis of 
 the annotated word:
+
 	MorphologicalParse getParse()
 
 Meaning of the annotated word:
